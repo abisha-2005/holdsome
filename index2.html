@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holdsome</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <div class="logo">hold<span>some</span></div>
+        <nav class="navbar">
+            <a href="login.html">Login</a>
+            <a href="signin.html">Sign In</a>
+            <a href="post.html" class="post-btn">Post</a>
+            <a href="purchase.html" class="purchase-btn">Purchase</a>
+        </nav>
+    </header>
+
+    <!-- SEARCH BAR -->
+    <div class="search-container">
+        <input type="text" placeholder="Type here to search..." id="searchInput">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- CATEGORY ICONS -->
+    <section class="categories">
+        <a href="phones.html" class="category">
+            <div class="circle"><img src="images/phone.png" alt="Phones"></div>
+            <p>Phones</p>
+        </a>
+        <a href="house.html" class="category">
+            <div class="circle"><img src="images/house.png" alt="House"></div>
+            <p>House</p>
+        </a>
+        <a href="cars.html" class="category">
+            <div class="circle"><img src="images/cars.png" alt="Cars"></div>
+            <p>Cars</p>
+        </a>
+        <a href="furnitures.html" class="category">
+            <div class="circle"><img src="images/furniture.png" alt="Furnitures"></div>
+            <p>Furnitures</p>
+        </a>
+        <a href="jewels.html" class="category">
+            <div class="circle"><img src="images/jewel.png" alt="Jewels"></div>
+            <p>Jewels</p>
+        </a>
+    </section>
+
+    <!-- PRODUCT CARDS -->
+    <section class="products">
+        <div class="product-card">
+            <img src="images/product1.jpg" alt="Product 1">
+            <h3>Product 1</h3>
+            <p>₹1000</p>
+            <a href="purchase.html?amount=1000" class="add-cart-btn">Add to Cart</a>
+            <a href="purchase.html?amount=1000" class="purchase-btn">Purchase</a>
+        </div>
+        <div class="product-card">
+            <img src="images/product2.jpg" alt="Product 2">
+            <h3>Product 2</h3>
+            <p>₹1500</p>
+            <a href="purchase.html?amount=1500" class="add-cart-btn">Add to Cart</a>
+            <a href="purchase.html?amount=1500" class="purchase-btn">Purchase</a>
+        </div>
+        <div class="product-card">
+            <img src="images/product3.jpg" alt="Product 3">
+            <h3>Product 3</h3>
+            <p>₹2000</p>
+            <a href="purchase.html?amount=2000" class="add-cart-btn">Add to Cart</a>
+            <a href="purchase.html?amount=2000" class="purchase-btn">Purchase</a>
+        </div>
+        <!-- Posted products will be added here -->
+        <div id="posted-products"></div>
+    </section>
+
+    <!-- PURCHASE MODAL REMOVED -->
+
+</body>
+</html>

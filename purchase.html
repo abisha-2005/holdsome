@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purchase Details - Holdsome</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">hold<span>some</span></div>
+        <nav class="navbar">
+            <a href="index2.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="signin.html">Sign In</a>
+            <a href="post.html" class="post-btn">Post</a>
+            <a href="purchase.html" class="purchase-btn">Purchase</a>
+        </nav>
+    </header>
+    <main class="purchase-details-center">
+        <h2>Purchase Details</h2>
+            <form class="purchase-details-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="place">Place</label>
+                    <input type="text" id="place" name="place" required>
+                </div>
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input type="text" id="city" name="city" required>
+                </div>
+                <button type="submit">Confirm Purchase</button>
+            </form>
+            <div id="cart-products" class="cart-products-section"></div>
+    </main>
+</body>
+</html>

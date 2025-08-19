@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Product - Holdsome</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">hold<span>some</span></div>
+        <nav class="navbar">
+            <a href="index2.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="signin.html">Sign In</a>
+            <a href="post.html" class="post-btn">Post</a>
+            <a href="purchase.html" class="purchase-btn">Purchase</a>
+        </nav>
+    </header>
+    <main class="post-product-center">
+        <h2>Post a Product</h2>
+        <form class="post-product-form" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="productType">Product Type</label>
+                <select id="productType" name="productType" required>
+                    <option value="">Select Type</option>
+                    <option value="Phones">Phones</option>
+                    <option value="House">House</option>
+                    <option value="Cars">Cars</option>
+                    <option value="Furnitures">Furnitures</option>
+                    <option value="Jewels">Jewels</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="productImage">Upload Image</label>
+                <input type="file" id="productImage" name="productImage" accept="image/*" required>
+            </div>
+            <div class="form-group">
+                <label for="productPrice">Price</label>
+                <input type="number" id="productPrice" name="productPrice" required>
+            </div>
+            <button type="submit" class="post-btn-submit">Post</button>
+        </form>
+    </main>
+<script>
+document.querySelector('.post-product-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const type = document.getElementById('productType').value;
+    const price = document.getElementById('productPrice').value;
+    const imageInput = document.getElementById('productImage');
+    const file = imageInput.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function(event) {
+        const imageData = event.target.result;
+        const product = { type, price, image: imageData };
+        let products = JSON.parse(localStorage.getItem('postedProducts') || '[]');
+        products.push(product);
+        localStorage.setItem('postedProducts', JSON.stringify(products));
+        alert('Product posted!');
+        window.location.href = 'index2.html';
+    };
+    reader.readAsDataURL(file);
+});
+</script>
+</body>
+</html>
